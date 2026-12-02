@@ -2,14 +2,24 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="flex flex-col sm:flex-row items-center">
+    <main className="flex flex-1 flex-col sm:flex-row items-center px-4">
       <section>
-        <h1>Find your next favourite book</h1>
-        <p>
+        <h1 className="text-[54px] font-bold sm:text-[56px]">
+          Find your next favourite book
+        </h1>
+        <p className="sm:hidden font-normal text-2xl">
           A cosy corner of the web where readers discover hand‑picked titles
           across every genre, from timeless classics to hidden indie gems.
         </p>
-        <Link className="inline-block border p-1" href="/books">
+        <p className="hidden sm:block font-normal text-2xl">
+          Tiny Library is a cosy corner of the web where readers discover
+          hand‑picked titles across every genre, from timeless classics to
+          hidden indie gems.
+        </p>
+        <Link
+          className="inline-block border-2 text-xl font-semibold p-1.25 mt-5 mb-2"
+          href="/books"
+        >
           Browse Books
         </Link>
       </section>
