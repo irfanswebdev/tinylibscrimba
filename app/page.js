@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col sm:flex-row items-center px-4">
-      <section>
+    <main className="flex flex-1 flex-col sm:flex-row items-center justify-evenly px-4 sm:gap-5">
+      <section className="max-w-[600px]">
         <h1 className="text-[54px] font-bold sm:text-[56px]">
           Find your next favourite book
         </h1>

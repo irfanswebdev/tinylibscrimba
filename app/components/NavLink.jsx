@@ -5,7 +5,10 @@ export default function NavLink({ children, href }) {
   const pathname = usePathname();
   const isActive = pathname.startsWith(href);
   return (
-    <Link className={`${isActive && "text-blue-700"}`} href={href}>
+    <Link
+      className={`${isActive && "text-orange-accent border-b border-b-orange-accent pb-3"}`}
+      href={href}
+    >
       {children}
     </Link>
   );
