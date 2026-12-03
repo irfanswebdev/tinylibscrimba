@@ -31,7 +31,7 @@ export default function NavBar() {
           </li>
         </ul>
       </nav>
-      <hr />
+      <hr className="mb-5" />
     </>
   );
 }

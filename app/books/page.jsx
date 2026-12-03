@@ -1,5 +1,5 @@
-export default function Books(){
-    return (
-        <h1>This is the books page</h1>
-    )
+import BookGrid from "@/app/components/BookGrid.jsx";
+
+export default function Books() {
+  return <BookGrid />;
 }
